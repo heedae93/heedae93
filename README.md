@@ -1,4 +1,4 @@
-# 👋 Hello, I'm [영문이름]
+# 👋 Hello, I'm daehee
 
 ### 🚀 **Architecture-Driven Backend Developer**
 안녕하세요! **견고한 구조와 확장성**을 고민하는 백엔드 개발자입니다.
