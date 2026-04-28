@@ -1,12 +1,6 @@
 # 👋 Hello, I'm daehee
 
-### 🚀 **Architecture-Driven Backend Developer**
-안녕하세요! **견고한 구조와 확장성**을 고민하는 백엔드 개발자입니다.
-단순히 기능만 구현하는 것이 아니라, 유지보수하기 좋은 코드를 작성하기 위해 **헥사고날 아키텍처(Hexagonal Architecture)**와 **MSA**를 적극 도입하고 있습니다.
 
-- ☕ 주력 언어는 **Java**와 **Spring Boot**입니다.
-- ☁️ **AWS Certified** 자격증을 보유하고 있으며, 클라우드 환경에 능숙합니다.
-- 📱 최근에는 **React Native**를 활용한 개인 프로젝트로 풀스택 경험을 확장하고 있습니다.
 
 ---
 
