@@ -25,5 +25,4 @@
 ### 🏆 Certifications
 - **AWS Certified Solutions Architect** (또는 보유하신 정확한 자격증 명)
 
-### 📈 GitHub Stats
-![My Stats](https://github-readme-stats.vercel.app/api?username=본인아이디&show_icons=true&bg_color=30,e96443,904e95&title_color=fff&text_color=fff)
+
